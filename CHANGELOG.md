@@ -10,6 +10,13 @@
 * Docs: rewrite README for new users and split contributor docs ([#80](https://github.com/test-kitchen/kitchen-vra/pull/80)) ([d9ebc45](https://github.com/test-kitchen/kitchen-vra/commit/d9ebc45))
 * Standardize renovate config and remove dependabot ([#81](https://github.com/test-kitchen/kitchen-vra/pull/81)) ([be552bd](https://github.com/test-kitchen/kitchen-vra/commit/be552bd))
 
+## [3.4.2](https://github.com/test-kitchen/kitchen-vra/compare/v3.4.1...v3.4.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([d203716](https://github.com/test-kitchen/kitchen-vra/commit/d203716dfc986ff000682070c540f22766ab1797))
+
 ## [3.4.1](https://github.com/test-kitchen/kitchen-vra/compare/v3.4.0...v3.4.1) (2026-08-30)
 
 
